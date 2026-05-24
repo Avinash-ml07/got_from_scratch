@@ -1,0 +1,221 @@
+Question: What is Python?
+Answer: Python is a high-level, interpreted programming language known for readability.
+
+Question: What is a tensor?
+Answer: A tensor is a multi-dimensional array of numbers used in deep learning.
+
+Question: What does PyTorch do?
+Answer: PyTorch is an open-source machine learning library used for applications such as computer vision and natural language processing.
+
+Question: What is a Transformer?
+Answer: A Transformer is a deep learning architecture that relies on self-attention mechanisms to process sequential data.
+
+Question: What is Python?
+Answer: Python is a high-level, interpreted programming language known for readability.
+
+Question: What is a tensor?
+Answer: A tensor is a multi-dimensional array of numbers used in deep learning.
+
+Question: What does PyTorch do?
+Answer: PyTorch is an open-source machine learning library used for applications such as computer vision and natural language processing.
+
+Question: What is a Transformer?
+Answer: A Transformer is a deep learning architecture that relies on self-attention mechanisms to process sequential data.Question: What is Python?
+Answer: Python is a high-level, interpreted programming language known for readability.
+
+Question: What is a tensor?
+Answer: A tensor is a multi-dimensional array of numbers used in deep learning.
+
+Question: What does PyTorch do?
+Answer: PyTorch is an open-source machine learning library used for applications such as computer vision and natural language processing.
+
+Question: What is a Transformer?
+Answer: A Transformer is a deep learning architecture that relies on self-attention mechanisms to process sequential data.
+
+Question: What is Python?
+Answer: Python is a high-level, interpreted programming language known for readability.
+
+Question: What is a tensor?
+Answer: A tensor is a multi-dimensional array of numbers used in deep learning.
+
+Question: What does PyTorch do?
+Answer: PyTorch is an open-source machine learning library used for applications such as computer vision and natural language processing.
+
+Question: What is a Transformer?
+Answer: A Transformer is a deep learning architecture that relies on self-attention mechanisms to process sequential data.Question: What is Python?
+Answer: Python is a high-level, interpreted programming language known for readability.
+
+Question: What is a tensor?
+Answer: A tensor is a multi-dimensional array of numbers used in deep learning.
+
+Question: What does PyTorch do?
+Answer: PyTorch is an open-source machine learning library used for applications such as computer vision and natural language processing.
+
+Question: What is a Transformer?
+Answer: A Transformer is a deep learning architecture that relies on self-attention mechanisms to process sequential data.
+
+Question: What is Python?
+Answer: Python is a high-level, interpreted programming language known for readability.
+
+Question: What is a tensor?
+Answer: A tensor is a multi-dimensional array of numbers used in deep learning.
+
+Question: What does PyTorch do?
+Answer: PyTorch is an open-source machine learning library used for applications such as computer vision and natural language processing.
+
+Question: What is a Transformer?
+Answer: A Transformer is a deep learning architecture that relies on self-attention mechanisms to process sequential data.Question: What is Python?
+Answer: Python is a high-level, interpreted programming language known for readability.
+
+Question: What is a tensor?
+Answer: A tensor is a multi-dimensional array of numbers used in deep learning.
+
+Question: What does PyTorch do?
+Answer: PyTorch is an open-source machine learning library used for applications such as computer vision and natural language processing.
+
+Question: What is a Transformer?
+Answer: A Transformer is a deep learning architecture that relies on self-attention mechanisms to process sequential data.
+
+Question: What is Python?
+Answer: Python is a high-level, interpreted programming language known for readability.
+
+Question: What is a tensor?
+Answer: A tensor is a multi-dimensional array of numbers used in deep learning.
+
+Question: What does PyTorch do?
+Answer: PyTorch is an open-source machine learning library used for applications such as computer vision and natural language processing.
+
+Question: What is a Transformer?
+Answer: A Transformer is a deep learning architecture that relies on self-attention mechanisms to process sequential data.Question: What is Python?
+Answer: Python is a high-level, interpreted programming language known for readability.
+
+Question: What is a tensor?
+Answer: A tensor is a multi-dimensional array of numbers used in deep learning.
+
+Question: What does PyTorch do?
+Answer: PyTorch is an open-source machine learning library used for applications such as computer vision and natural language processing.
+
+Question: What is a Transformer?
+Answer: A Transformer is a deep learning architecture that relies on self-attention mechanisms to process sequential data.
+
+Question: What is Python?
+Answer: Python is a high-level, interpreted programming language known for readability.
+
+Question: What is a tensor?
+Answer: A tensor is a multi-dimensional array of numbers used in deep learning.
+
+Question: What does PyTorch do?
+Answer: PyTorch is an open-source machine learning library used for applications such as computer vision and natural language processing.
+
+Question: What is a Transformer?
+Answer: A Transformer is a deep learning architecture that relies on self-attention mechanisms to process sequential data.Question: What is Python?
+Answer: Python is a high-level, interpreted programming language known for readability.
+
+Question: What is a tensor?
+Answer: A tensor is a multi-dimensional array of numbers used in deep learning.
+
+Question: What does PyTorch do?
+Answer: PyTorch is an open-source machine learning library used for applications such as computer vision and natural language processing.
+
+Question: What is a Transformer?
+Answer: A Transformer is a deep learning architecture that relies on self-attention mechanisms to process sequential data.
+
+Question: What is Python?
+Answer: Python is a high-level, interpreted programming language known for readability.
+
+Question: What is a tensor?
+Answer: A tensor is a multi-dimensional array of numbers used in deep learning.
+
+Question: What does PyTorch do?
+Answer: PyTorch is an open-source machine learning library used for applications such as computer vision and natural language processing.
+
+Question: What is a Transformer?
+Answer: A Transformer is a deep learning architecture that relies on self-attention mechanisms to process sequential data.Question: What is Python?
+Answer: Python is a high-level, interpreted programming language known for readability.
+
+Question: What is a tensor?
+Answer: A tensor is a multi-dimensional array of numbers used in deep learning.
+
+Question: What does PyTorch do?
+Answer: PyTorch is an open-source machine learning library used for applications such as computer vision and natural language processing.
+
+Question: What is a Transformer?
+Answer: A Transformer is a deep learning architecture that relies on self-attention mechanisms to process sequential data.
+
+Question: What is Python?
+Answer: Python is a high-level, interpreted programming language known for readability.
+
+Question: What is a tensor?
+Answer: A tensor is a multi-dimensional array of numbers used in deep learning.
+
+Question: What does PyTorch do?
+Answer: PyTorch is an open-source machine learning library used for applications such as computer vision and natural language processing.
+
+Question: What is a Transformer?
+Answer: A Transformer is a deep learning architecture that relies on self-attention mechanisms to process sequential data.Question: What is Python?
+Answer: Python is a high-level, interpreted programming language known for readability.
+
+Question: What is a tensor?
+Answer: A tensor is a multi-dimensional array of numbers used in deep learning.
+
+Question: What does PyTorch do?
+Answer: PyTorch is an open-source machine learning library used for applications such as computer vision and natural language processing.
+
+Question: What is a Transformer?
+Answer: A Transformer is a deep learning architecture that relies on self-attention mechanisms to process sequential data.
+
+Question: What is Python?
+Answer: Python is a high-level, interpreted programming language known for readability.
+
+Question: What is a tensor?
+Answer: A tensor is a multi-dimensional array of numbers used in deep learning.
+
+Question: What does PyTorch do?
+Answer: PyTorch is an open-source machine learning library used for applications such as computer vision and natural language processing.
+
+Question: What is a Transformer?
+Answer: A Transformer is a deep learning architecture that relies on self-attention mechanisms to process sequential data.Question: What is Python?
+Answer: Python is a high-level, interpreted programming language known for readability.
+
+Question: What is a tensor?
+Answer: A tensor is a multi-dimensional array of numbers used in deep learning.
+
+Question: What does PyTorch do?
+Answer: PyTorch is an open-source machine learning library used for applications such as computer vision and natural language processing.
+
+Question: What is a Transformer?
+Answer: A Transformer is a deep learning architecture that relies on self-attention mechanisms to process sequential data.
+
+Question: What is Python?
+Answer: Python is a high-level, interpreted programming language known for readability.
+
+Question: What is a tensor?
+Answer: A tensor is a multi-dimensional array of numbers used in deep learning.
+
+Question: What does PyTorch do?
+Answer: PyTorch is an open-source machine learning library used for applications such as computer vision and natural language processing.
+
+Question: What is a Transformer?
+Answer: A Transformer is a deep learning architecture that relies on self-attention mechanisms to process sequential data.Question: What is Python?
+Answer: Python is a high-level, interpreted programming language known for readability.
+
+Question: What is a tensor?
+Answer: A tensor is a multi-dimensional array of numbers used in deep learning.
+
+Question: What does PyTorch do?
+Answer: PyTorch is an open-source machine learning library used for applications such as computer vision and natural language processing.
+
+Question: What is a Transformer?
+Answer: A Transformer is a deep learning architecture that relies on self-attention mechanisms to process sequential data.
+
+Question: What is Python?
+Answer: Python is a high-level, interpreted programming language known for readability.
+
+Question: What is a tensor?
+Answer: A tensor is a multi-dimensional array of numbers used in deep learning.
+
+Question: What does PyTorch do?
+Answer: PyTorch is an open-source machine learning library used for applications such as computer vision and natural language processing.
+
+Question: What is a Transformer?
+Answer: A Transformer is a deep learning architecture that relies on self-attention mechanisms to process sequential data.
